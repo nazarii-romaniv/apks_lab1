@@ -46,5 +46,20 @@
 ```
 
 <!-- project:start -->
-_Ця секція заповнюється агентом командою `/create-project`._
+## Rust Hello World
+
+Мінімальний кросплатформний проєкт Rust/Cargo з бібліотекою `add` та виконавчим файлом `hello`.
+
+Структура:
+- `src/lib.rs` — функція `add`
+- `src/main.rs` — точка входу `hello`
+- `tests/basic_addition.rs` — тест `BasicAddition`
+- `ci.sh`, `ci.bat` — локальні перевірки збірки
+
+Команди:
+- `cargo run --release`
+- `.\ci.bat`
+- `./ci.sh`
+
+Детальна інструкція: [docs/usage.md](docs/usage.md).
 <!-- project:end -->
